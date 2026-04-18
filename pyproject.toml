@@ -32,6 +32,7 @@ keywords = [
     "scraper",
     "chrome",
 ]
+
 requires-python = ">=3.10"
 classifiers = [
     "Operating System :: OS Independent",
